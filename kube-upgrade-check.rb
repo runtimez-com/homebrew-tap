@@ -5,21 +5,21 @@
 class KubeUpgradeCheck < Formula
   desc "Find what breaks before you upgrade Kubernetes"
   homepage "https://github.com/runtimez-com/kube-upgrade-check"
-  version "0.1.7"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_darwin_amd64.tar.gz"
-      sha256 "00205fad03087328ace0027635ab47511eb0d86bb5a3990d9acc0566c7e2cd61"
+      url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_darwin_amd64.tar.gz"
+      sha256 "26f7f9d87849ad79b8d807aa73020f6ea0a46be90a3aedbaf103c21c0a5f977e"
 
       def install
         bin.install "kube-upgrade-check"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_darwin_arm64.tar.gz"
-      sha256 "48028a73f61ed65ef4edcfe075a351bf5dc1bc3545bf83fc70cc2a42a0dcf08f"
+      url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_darwin_arm64.tar.gz"
+      sha256 "0bb267d28ef103f6450814efa5e930bf2599915baa511d60aec2f32fafd1ba8b"
 
       def install
         bin.install "kube-upgrade-check"
@@ -30,8 +30,8 @@ class KubeUpgradeCheck < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_linux_amd64.tar.gz"
-        sha256 "f6460dface4871a81d8992108f4e6163763d495a185ec41334bdc5e86b2ed752"
+        url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_linux_amd64.tar.gz"
+        sha256 "95590534f63157f5a6f2548f3100acdfa3675a99352acc83f1bfc0dc936c1057"
 
         def install
           bin.install "kube-upgrade-check"
@@ -40,8 +40,8 @@ class KubeUpgradeCheck < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.1.7/kube-upgrade-check_0.1.7_linux_arm64.tar.gz"
-        sha256 "749a3d80f3f2ad17c031872ab83d80f5aa9945cbf88977bb661deead7a16f491"
+        url "https://github.com/runtimez-com/kube-upgrade-check/releases/download/v0.2.0/kube-upgrade-check_0.2.0_linux_arm64.tar.gz"
+        sha256 "a979156b217ca0ece8aa49af07b4ff022abdc305bf6cc6b4a2f4531bb49a23e5"
 
         def install
           bin.install "kube-upgrade-check"
